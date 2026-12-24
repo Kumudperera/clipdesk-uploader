@@ -1,0 +1,9 @@
+# Secrets: never commit these
+app.json
+token.json
+token*.json
+*.json.tmp
+
+__pycache__/
+*.pyc
+.venv/
